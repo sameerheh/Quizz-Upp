@@ -1,0 +1,1001 @@
+category,difficulty,question,correct_answer,incorrect_answers,_corrected_reason,qid
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,easy,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Politics,medium,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,medium,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Politics,hard,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Politics,medium,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,easy,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,easy,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,easy,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,easy,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Politics,easy,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+History,easy,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Geography,easy,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,hard,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,hard,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,easy,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Politics,easy,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,hard,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,easy,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Geography,easy,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,medium,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Politics,hard,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Geography,hard,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Geography,hard,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,easy,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,easy,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Geography,easy,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,easy,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Geography,easy,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Politics,easy,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Geography,hard,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,medium,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Politics,easy,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,medium,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,easy,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,hard,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,hard,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,hard,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Politics,medium,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Geography,hard,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Politics,easy,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Geography,hard,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,hard,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Politics,medium,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+History,hard,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,easy,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,hard,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Geography,easy,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,hard,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Geography,hard,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,easy,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Geography,easy,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,easy,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Politics,easy,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,easy,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Politics,hard,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Politics,medium,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Geography,hard,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Politics,easy,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Geography,easy,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Geography,easy,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Geography,hard,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+History,hard,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+History,easy,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Politics,hard,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Politics,hard,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Politics,medium,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+History,easy,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,easy,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+History,hard,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Politics,medium,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,hard,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,hard,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Politics,easy,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Politics,medium,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Politics,medium,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Geography,easy,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+History,easy,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Politics,easy,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,easy,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Geography,easy,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Geography,easy,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,hard,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,hard,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,easy,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,easy,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Politics,medium,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Geography,hard,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Politics,easy,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,easy,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Geography,hard,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Politics,hard,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,easy,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,easy,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Politics,hard,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Geography,hard,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,hard,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Politics,easy,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Politics,easy,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,hard,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Geography,hard,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,hard,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Politics,easy,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+History,easy,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,hard,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,hard,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,hard,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Politics,hard,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,hard,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Geography,easy,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,easy,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+History,easy,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Politics,medium,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,medium,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Geography,easy,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Politics,hard,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Politics,easy,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Politics,easy,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,easy,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,easy,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+History,easy,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Geography,easy,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Politics,easy,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Politics,easy,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,hard,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Politics,hard,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Politics,easy,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+History,easy,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Politics,easy,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+History,easy,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,hard,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,hard,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Politics,easy,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,easy,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,easy,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,easy,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,easy,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+History,hard,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Politics,easy,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,medium,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+History,easy,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Politics,medium,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+History,easy,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Politics,medium,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,hard,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Geography,hard,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,easy,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Politics,hard,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+History,hard,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,medium,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Politics,medium,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,hard,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Geography,medium,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+History,hard,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Politics,hard,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Economy,easy,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Sports,easy,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+History,medium,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+History,easy,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Politics,hard,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Sports,easy,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Geography,medium,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Politics,hard,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Politics,hard,Who was the first Prime Minister of India?,Jawaharlal Nehru,Mahatma Gandhi|Sardar Patel|Rajendra Prasad,,c5eb2216b1c05fb4bb8718b40aedd0f3
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Geography,hard,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Geography,easy,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Geography,hard,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,medium,Who is the current Chief Election Commissioner of India (2025)?,Rajiv Kumar,Sushil Chandra|Sunil Arora|Om Prakash Rawat,,2323041691ef5422b6c5fa1999089116
+Politics,medium,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+History,easy,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Science & Tech,medium,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+History,medium,Who was the main Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,2b7d155aed075176868e4bb2a4c7683f
+Geography,hard,Which river flows through Delhi?,Yamuna,Ganga|Brahmaputra|Narmada,,99ef00e87f8c51e6a463eed1d23883bf
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Politics,medium,Which Indian state first implemented 33% reservation for women in local bodies?,Bihar,Kerala|Gujarat|Madhya Pradesh,,0ea4160251dc55239a77792846a71548
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Geography,easy,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Politics,easy,Who is the current President of India?,Droupadi Murmu,Ram Nath Kovind|Pratibha Patil|A.P.J. Abdul Kalam,,dd8c671d05745546b244ce73f673c6a9
+Science & Tech,easy,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Sports,medium,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Culture,medium,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Politics,hard,Which article of the Constitution grants Right to Freedom of Speech?,Article 19,Article 21|Article 15|Article 32,,512f851ead7e5e0cb0dcd44b1fbc5e68
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Economy,hard,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+Sports,hard,Who captained India in the 2024 T20 World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,458a512eef625050b1e60263a9a390b4
+Economy,medium,What does UPI stand for?,Unified Payments Interface,Universal Payment Index|Unique Pay Integration|Unified Process Interface,,5d42959962d95c4c9ca67b465a8efbaf
+History,easy,Who was the last Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,b2a97c0dc8c7572ca0fb84e2970566f0
+Fun,medium,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,easy,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Fun,hard,The viral phrase 'Just looking like a wow' came from what?,Clothing Store Video,Bollywood Song|TV Serial|IPL Commentary,,ebc76b642ae35748abc11b2cd6ac7077
+Geography,medium,Which river flows through Kolkata?,Hooghly,Ganga|Brahmaputra|Narmada,river_mcq,6cfcaa3e4238547eb25d5a1bb8259345
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Culture,easy,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Science & Tech,hard,When did ISRO launch Chandrayaan-3?,July 14 2023,August 15 2023|July 22 2022|September 10 2022,,82c0eacb79805e838c5d3276ae124174
+Culture,hard,Who directed the movie 'Jawan' (2023)?,Atlee,Rajkumar Hirani|Sanjay Leela Bhansali|S.S. Rajamouli,,be1776f26eae54ad938af384d2782f91
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+History,easy,Who was the first Mughal emperor of India?,Babur,Akbar|Aurangzeb|Humayun,,d8f16bb9612e5a02a81e23724796b733
+Sports,hard,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c
+Geography,medium,Which river flows through Patna?,Ganga,Ganga|Brahmaputra|Narmada,river_mcq,d1d8ab3ff44757d48dcf6d980a284878
+Geography,hard,Which river flows through Ahmedabad?,Sabarmati,Ganga|Brahmaputra|Narmada,river_mcq,e5c5b79cb3515ea9b3f98c25f0503eeb
+Sports,medium,Who captained India in the 2023 ODI World Cup?,Rohit Sharma,Virat Kohli|Hardik Pandya|KL Rahul,,13cccb29e7915d1699fd118ae776d22c

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SmartQuizAI — ML Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #0f172a; color: #e2e8f0; font-family: sans-serif; }
+    .card { background: rgba(255,255,255,0.05); border-radius: 1rem; padding: 1.5rem; margin: 1rem; }
+  </style>
+</head>
+<body class="p-6">
+  <h1 class="text-3xl font-bold mb-4">🧠 SmartQuizAI ML Dashboard</h1>
+
+  <div class="card">
+    <label for="tokenInput" class="block mb-2">Enter User Token:</label>
+    <input id="tokenInput" class="w-1/2 p-2 rounded text-black" placeholder="Paste token here (from /api/start)" />
+    <button id="fetchBtn" class="ml-2 px-4 py-2 rounded bg-indigo-600 hover:bg-indigo-500">Fetch Stats</button>
+  </div>
+
+  <div id="statsContainer" class="hidden">
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card">
+        <h2 class="text-xl font-semibold mb-2">📊 Accuracy by Category</h2>
+        <canvas id="categoryChart"></canvas>
+      </div>
+      <div class="card">
+        <h2 class="text-xl font-semibold mb-2">🧩 Weak & Strong Categories</h2>
+        <ul id="catList" class="list-disc ml-6"></ul>
+      </div>
+      <div class="card">
+        <h2 class="text-xl font-semibold mb-2">🎚️ Preferred Difficulty</h2>
+        <p id="prefDiff" class="text-2xl font-bold text-indigo-400"></p>
+      </div>
+      <div class="card">
+        <h2 class="text-xl font-semibold mb-2">⏱️ Avg Response Time</h2>
+        <canvas id="timeChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById("fetchBtn");
+    const tokenInput = document.getElementById("tokenInput");
+    const statsDiv = document.getElementById("statsContainer");
+
+    btn.onclick = async () => {
+      const token = tokenInput.value.trim();
+      if (!token) return alert("Please enter a token!");
+      const res = await fetch(`/api/ml_stats?token=${token}`);
+      const data = await res.json();
+
+      if (!data.user_pattern) return alert("No data found for that token!");
+      statsDiv.classList.remove("hidden");
+
+      const pattern = data.user_pattern;
+      const cats = pattern.performance_by_category;
+      const diffs = pattern.performance_by_difficulty;
+      const times = pattern.avg_response_time;
+
+      // Accuracy by category
+      const labels = Object.keys(cats);
+      const accuracy = labels.map(c => {
+        const {correct,total} = cats[c];
+        return total ? ((correct/total)*100).toFixed(1) : 0;
+      });
+      new Chart(document.getElementById("categoryChart"), {
+        type: "bar",
+        data: {
+          labels,
+          datasets: [{
+            label: "Accuracy (%)",
+            data: accuracy,
+          }]
+        },
+        options: {
+          scales: {
+            y: { beginAtZero: true, max: 100 }
+          }
+        }
+      });
+
+      // Weak & strong categories
+      const catList = document.getElementById("catList");
+      catList.innerHTML = `
+        <li><b>Weak:</b> ${pattern.weak_categories.join(", ") || "None"}</li>
+        <li><b>Strong:</b> ${pattern.strong_categories.join(", ") || "None"}</li>
+      `;
+
+      // Preferred difficulty
+      document.getElementById("prefDiff").textContent = pattern.preferred_difficulty.toUpperCase();
+
+      // Avg Response Time
+      const timeLabels = Object.keys(times);
+      const avgTimes = timeLabels.map(d => {
+        const arr = times[d];
+        return arr.length ? Math.round(arr.reduce((a,b)=>a+b,0)/arr.length) : 0;
+      });
+      new Chart(document.getElementById("timeChart"), {
+        type: "bar",
+        data: {
+          labels: timeLabels,
+          datasets: [{
+            label: "Avg Time (ms)",
+            data: avgTimes
+          }]
+        },
+        options: { scales: { y: { beginAtZero: true } } }
+      });
+    };
+  </script>
+</body>
+</html>

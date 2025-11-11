@@ -1,0 +1,17 @@
+# Ignore Python cache and environment
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Environment variables
+.env
